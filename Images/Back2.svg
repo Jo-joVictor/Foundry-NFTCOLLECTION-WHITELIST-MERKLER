@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200">
+  <rect width="100%" height="100%" fill="skyblue"/>
+  <rect y="150" width="500" height="50" fill="gray"/>
+  <rect y="180" width="500" height="20" fill="yellow"/>
+  <!-- Car -->
+  <rect x="80" y="120" width="100" height="50" fill="red" rx="10"/>
+  <circle cx="100" cy="170" r="15" fill="black"/>
+  <circle cx="160" cy="170" r="15" fill="black"/>
+</svg>

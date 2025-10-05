@@ -1,0 +1,8 @@
+{
+  "name": "Dynamic Car #2",
+  "description": "The car moves based on AAVE/ETH price",
+  "attributes": [
+    { "trait_type": "Position", "value": "Back1" }
+  ],
+  "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJza3libHVlIi8+PHJlY3QgeT0iMTUwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjUwIiBmaWxsPSJncmF5Ii8+PHJlY3QgeT0iMTgwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjIwIiBmaWxsPSJ5ZWxsb3ciLz48IS0tIENhciAtLT48cmVjdCB4PSIxNDAiIHk9IjEyMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSI1MCIgZmlsbD0icmVkIiByeD0iMTAiLz48Y2lyY2xlIGN4PSIxNjAiIGN5PSIxNzAiIHI9IjE1IiBmaWxsPSJibGFjayIvPjxjaXJjbGUgY3g9IjIyMCIgY3k9IjE3MCIgcj0iMTUiIGZpbGw9ImJsYWNrIi8+PC9zdmc+"
+}
